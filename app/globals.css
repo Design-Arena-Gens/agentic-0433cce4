@@ -1,0 +1,34 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --safe-bottom: env(safe-area-inset-bottom);
+  --safe-top: env(safe-area-inset-top);
+}
+
+html, body, #__next {
+  height: 100%;
+}
+
+body {
+  @apply bg-white text-gray-900;
+}
+
+.leaflet-container {
+  height: 100%;
+  width: 100%;
+}
+
+/* Improve tap targets */
+.btn {
+  @apply min-h-[44px] min-w-[44px] inline-flex items-center justify-center rounded-md;
+}
+
+.card {
+  @apply bg-white rounded-xl shadow-card overflow-hidden ring-1 ring-black/5;
+}
+
+.safe-bottom {
+  padding-bottom: max(1rem, var(--safe-bottom));
+}
